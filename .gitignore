@@ -1,0 +1,11 @@
+guests/bao-hyp/
+guests/bao-hyp/
+guests/br-aarch64-stable_20241008/
+guests/linux-stable_20241008/
+guests/lloader
+guests/devicetrees/px4/*.dtb
+guests/px4/buildroot/rootfs_overlays/home/px4/
+bin/
+firmware/
+px4/PX4-Autopilot/
+px4/rootfs_overlays/

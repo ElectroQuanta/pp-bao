@@ -1,0 +1,12 @@
+arm_64bit=1
+arm_boost=1
+enable_gic=1
+armstub=bl31.bin
+kernel=u-boot.bin
+
+# Disable Bluetooth and enable UART5 (GPIO 12 and 13)
+dtoverlay=disable-bt
+dtoverlay=uart5
+
+## Other configurations
+dtoverlay=vc4-kms-v3d,cma-512
