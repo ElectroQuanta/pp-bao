@@ -112,3 +112,9 @@
 8) Login into the system:
    1) username: root
    2) pass: root
+9) There is a init script inside each script (e.g., ~~/px4_init.sh~) for easier
+   bootstrapping.
+   #+begin_src bash
+     ./px4_init.sh/
+   #+end_src
+
